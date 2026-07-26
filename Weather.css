@@ -1,0 +1,125 @@
+@import url('https://googleapis.com');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  background: linear-gradient(270deg, #996df1, #1aa2f1, #86edbb, #d1ebae);
+  background-size: 400% 400%;
+  animation: colourChange 15s ease infinite;
+}
+
+@keyframes colourChange {
+
+  0%,
+  100% {
+    background-position: 0% 50%;
+  }
+
+  50% {
+    background-position: 100% 50%;
+  }
+}
+
+.card {
+  width: 90%;
+  max-width: 470px;
+  background: linear-gradient(130deg, #ef0892, #56c2e6);
+  color: white;
+  margin: 100px 100px ;
+  border-radius: 20px;
+  padding: 40px 35px;
+  text-align: center;
+
+}
+
+.search {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.inputBx {
+  border: 0px;
+  outline: 0px;
+  background: rgb(208, 228, 230);
+  color: grey;
+  padding: 10px 25px;
+  flex: 1;
+  margin-right: 15px;
+  font-size: 18px;
+  border-radius: 30px;
+}
+
+.search button {
+  border: 0px;
+  outline: 0px;
+  background: rgb(208, 228, 230);
+  border-radius: 50%;
+  width: 50px;
+  height: 50px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.search button img {
+  width: 30px;
+}
+
+#weatherIcon {
+  width: 170px;
+  margin-top: 30px;
+}
+
+.temp {
+  font-size: 80px;
+  font-weight: 500;
+}
+
+.city {
+  font-size: 45px;
+  font-weight: 350;
+  text-transform: capitalize;
+}
+
+.details {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0px 20px;
+  margin-top: 50px;
+  gap: 20px;
+  text-transform: capitalize;
+}
+
+.col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.col img{
+  width: 60px;
+}
+.error{
+  text-align: left;
+  margin-left: 10px;
+  margin-top: 10px;
+  text-transform: capitalize;
+  color: rgb(247, 69, 69);
+  display: none;
+}
+.weather{
+  display: none;
+}
